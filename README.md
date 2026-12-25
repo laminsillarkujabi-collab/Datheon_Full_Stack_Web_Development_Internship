@@ -19,5 +19,6 @@ A portfolio website showing my background, skills and projects.
 - Created by Lamin Sillar Kujabi
 - Year: December, 2026
 
+Live site: https://laminsillarkujabi-collab.github.io/Datheon_Full_Stack_Web_Development_Internship/task-1-portfolio/
 
 
